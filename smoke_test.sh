@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Smoke test : verifie que l'API repond correctement
 # Usage : ./smoke_test.sh [BASE_URL] [FICHIER_RESULTAT]
-BASE_URL="${1:-http://localhost:5000}"
+BASE_URL="${1:-http://localhost:8000}"
 REPORT="${2:-smoke-results.txt}"
 PASSED=0
 FAILED=0
